@@ -18,6 +18,9 @@ jobs:
           cache: true
           channel: stable
 
+      - name: Pub Get
+        run: flutter pub get
+
       - name: Running Dart SDK
         run: dart format --set-exit-if-changed .
 

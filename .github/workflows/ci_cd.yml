@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up Flutter SDK
-        uses: subusito/flutter-action@v2
+        uses: subosito/flutter-action@v2
         with:
           cache: true
           channel: stable

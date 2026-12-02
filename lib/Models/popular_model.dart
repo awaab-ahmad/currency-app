@@ -1,4 +1,3 @@
-
 import 'package:world_countries/world_countries.dart';
 
 class PopularState {

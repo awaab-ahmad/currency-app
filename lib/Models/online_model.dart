@@ -1,4 +1,3 @@
-
 class DataFromWebsite {
   bool isLoading;
   dynamic dataFromWeb;

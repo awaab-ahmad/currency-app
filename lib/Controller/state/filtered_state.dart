@@ -4,9 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:world_countries/world_countries.dart';
 
-
 // now making the variable of it
-
 
 class FilterPod extends StateNotifier<FilteredListState> {
   FilterPod()

@@ -1,4 +1,3 @@
-
 class CurrencyFromToSection {
   String lastUpdated;
   String fromCurrFlg;

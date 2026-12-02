@@ -1,10 +1,4 @@
-import 'package:currency/Controller/state/added_curreny_state.dart';
-import 'package:currency/Controller/state/currency_state.dart';
-import 'package:currency/Controller/state/filtered_state.dart';
-import 'package:currency/Controller/state/online_state.dart';
-import 'package:currency/Controller/state/popular_state.dart';
 import 'package:currency/Controller/providers.dart';
-import 'package:currency/Controller/state/shared_preferences.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

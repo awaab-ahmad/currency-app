@@ -1,0 +1,48 @@
+name: Currency App
+
+on: 
+  push:
+  pull_request:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Set Up Engine
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter SDK
+        uses: subusito/flutter-action@v2
+        with:
+          cache: true
+          channel: stable
+
+      - name: Running Dart SDK
+        run: dart format --set-exit-if-changed .
+
+  build_App:
+    runs-on: ubuntu-latest
+    needs: setup
+
+    steps:
+      - name: Engine Set
+        uses: actions/checkout@v4
+
+      - name: Flutter SDK
+        uses: subosito/flutter-action@v2
+
+      - name: Flutter clean
+        run: flutter clean
+
+      - name: Flutter Get
+        run: flutter pub get
+
+      - name: Build the app
+        run: flutter build apk --split-per-abi
+
+      - name: Uploading the applcation
+        uses: actions/upload-artifact@v4
+        with:
+          name: Released Currency Application
+          path: build/app/outputs/flutter-apk

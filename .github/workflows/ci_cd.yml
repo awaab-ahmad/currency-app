@@ -62,7 +62,7 @@ jobs:
       - name: Downloading the built apk
         uses: actions/download-artifact@v4
         with: 
-          path: build/app/outputs/flutter-apk/
+          path: build/app/outputs/flutter-apk
 
       - name: Ready up the release page
         uses: softprops/action-gh-release@v2

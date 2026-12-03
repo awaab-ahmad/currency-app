@@ -5,7 +5,7 @@ on:
     tag: 'v*'
   pull_request:
 
-permission: 
+permissions: 
   contents: write
 
 jobs:
